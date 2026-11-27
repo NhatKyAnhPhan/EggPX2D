@@ -1,0 +1,13 @@
+{
+  "elements": [
+    { "id": "fire", "name": "Hỏa", "main": "#ff7a3c", "sub": "#ffd08a", "dark": "#8c2a10", "glow": "#ffb066" },
+    { "id": "ice", "name": "Băng", "main": "#5fc8ff", "sub": "#d6f4ff", "dark": "#1d5a80", "glow": "#a8e6ff" },
+    { "id": "thunder", "name": "Lôi", "main": "#ffe14d", "sub": "#fff7c2", "dark": "#8a6a00", "glow": "#fff09a" },
+    { "id": "poison", "name": "Độc", "main": "#8ee04a", "sub": "#dcffb0", "dark": "#3a6b16", "glow": "#c4ff7a" },
+    { "id": "rock", "name": "Thạch", "main": "#b08a63", "sub": "#e0c8a8", "dark": "#5c4326", "glow": "#d8b98f" },
+    { "id": "shadow", "name": "Ám", "main": "#9a6bff", "sub": "#d8c8ff", "dark": "#3d2270", "glow": "#c4a8ff" },
+    { "id": "light", "name": "Quang", "main": "#fff0a8", "sub": "#ffffff", "dark": "#8a7a2a", "glow": "#fff9d8" }
+  ],
+  "suffixes": ["Tinh", "Thú", "Ma", "Long", "Quỷ", "Vương", "Yêu", "Nhím", "Sên", "Bọ"],
+  "titles": ["", "", "", "Cổ Đại ", "Hư Không ", "Thiên Giới "]
+}

@@ -1,0 +1,44 @@
+{
+  "upgrades": [
+    {
+      "id": "damage",
+      "name": "Sức Mạnh",
+      "desc": "+4 sát thương mỗi cấp",
+      "base_cost": 25,
+      "growth": 1.45,
+      "max": 60,
+      "tag": "ST",
+      "color": "#ff7a3c"
+    },
+    {
+      "id": "speed",
+      "name": "Nhanh Nhẹn",
+      "desc": "-0.03s hồi chiêu đánh mỗi cấp",
+      "base_cost": 30,
+      "growth": 1.5,
+      "max": 15,
+      "tag": "TN",
+      "color": "#5fb8ff"
+    },
+    {
+      "id": "vitality",
+      "name": "Sinh Lực",
+      "desc": "+25 máu tối đa mỗi cấp",
+      "base_cost": 35,
+      "growth": 1.5,
+      "max": 40,
+      "tag": "SL",
+      "color": "#6ee7a8"
+    },
+    {
+      "id": "luck",
+      "name": "May Mắn",
+      "desc": "+4% tỉ lệ rơi trứng mỗi cấp",
+      "base_cost": 45,
+      "growth": 1.55,
+      "max": 20,
+      "tag": "MM",
+      "color": "#ffc93c"
+    }
+  ]
+}

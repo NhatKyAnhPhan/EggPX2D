@@ -1,0 +1,8 @@
+# Godot 4 cache / build
+.godot/
+export/
+*.translation
+
+# OS
+Thumbs.db
+.DS_Store

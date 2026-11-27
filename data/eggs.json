@@ -1,0 +1,52 @@
+{
+  "tiers": [
+    {
+      "id": "common",
+      "name": "Trứng Thường",
+      "short": "Thường",
+      "color": "#9bd35a",
+      "color_dark": "#4f7a24",
+      "accent": "#e7ffb0",
+      "income": [1, 3],
+      "power": [8, 40],
+      "hatch_time": 0.9,
+      "desc": "Trứng phổ biến. Quái con yếu nhưng chăm chỉ kiếm tiền."
+    },
+    {
+      "id": "rare",
+      "name": "Trứng Hiếm",
+      "short": "Hiếm",
+      "color": "#4fb3ff",
+      "color_dark": "#1d4f8f",
+      "accent": "#bfe6ff",
+      "income": [4, 9],
+      "power": [45, 130],
+      "hatch_time": 1.2,
+      "desc": "Trứng ánh xanh. Quái nở ra có tố chất khá."
+    },
+    {
+      "id": "epic",
+      "name": "Trứng Sử Thi",
+      "short": "Sử Thi",
+      "color": "#c46bff",
+      "color_dark": "#5f2a8c",
+      "accent": "#f0c8ff",
+      "income": [12, 26],
+      "power": [140, 340],
+      "hatch_time": 1.6,
+      "desc": "Trứng tím huyền bí. Quái thường có cánh hoặc sừng."
+    },
+    {
+      "id": "legendary",
+      "name": "Trứng Huyền Thoại",
+      "short": "Huyền Thoại",
+      "color": "#ffc93c",
+      "color_dark": "#8a5a00",
+      "accent": "#fff2b0",
+      "income": [32, 60],
+      "power": [380, 800],
+      "hatch_time": 2.2,
+      "desc": "Trứng vàng rực. Quái mang hào quang và sức mạnh cực lớn."
+    }
+  ]
+}
